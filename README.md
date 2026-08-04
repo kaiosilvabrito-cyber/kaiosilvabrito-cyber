@@ -18,7 +18,7 @@ Sou estudante do ensino médio técnico de **Desenvolvimento e Análise de Siste
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
@@ -26,7 +26,14 @@ Sou estudante do ensino médio técnico de **Desenvolvimento e Análise de Siste
 ### Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://metrics.lecoq.io/kaiosilvabrito-cyber?template=classic&config.timezone=America%2FSao_Paulo" alt="Estatísticas do GitHub de Kaio Silva" width="100%">
+  <img src="https://github-readme-stats.vercel.app/api?username=kaiosilvabrito-cyber&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Kaio Silva GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiosilvabrito-cyber&layout=compact&theme=dark" alt="Top Languages" />
+</p>
+
+### Minhas Contribuições (Snake Game)
+
+<p align="center">
+  <img src="https://github.com/kaiosilvabrito-cyber/kaiosilvabrito-cyber/blob/output/github-snake-dark.svg" alt="GitHub Snake Game" />
 </p>
 
 ### Como me encontrar
