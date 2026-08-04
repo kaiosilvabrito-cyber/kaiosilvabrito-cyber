@@ -1,49 +1,15 @@
-# Olá! Eu sou o Kaio Silva
+# ðŸ'« Sobre mim:
+Olá! Eu sou o Kaio Silva<br><br><br>Sobre mim<br>Sou estudante do ensino médio técnico de Desenvolvimento e Análise de Sistemas . Tenho paixão pela tecnologia e estou sempre buscando aprender e aprimorar minhas habilidades em programação, com foco em criar soluções modernas e eficientes.<br><br>Atualmente estou estudando Java e JavaScript.<br>Busco constantemente novos desafios no mundo do desenvolvimento.<br>Estudante técnico focado em análise e desenvolvimento.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/master/assets/developer.gif" width="400" alt="Desenvolvedor">
-</p>
 
-### Sobre mim
+## ðŸŒ Redes sociais:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kaio-silva-6459372b8?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaio.silva.brito@escola.pr.gov.br)
 
-Sou estudante do ensino médio técnico de **Desenvolvimento e Análise de Sistemas**. Tenho paixão por tecnologia e estou sempre buscando aprender e aprimorar minhas habilidades em programação, com foco em criar soluções modernas e eficientes.
+# ðŸ'» Conjunto de tecnologias:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# ðŸ“Š Estatísticas do GitHub:
+![](https://github-readme-stats.shion.dev/api?username=kaiosilvabrito-cyber&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=kaiosilvabrito-cyber&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=kaiosilvabrito-cyber&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- Atualmente estou estudando **Java** e **JavaScript**.
-- Busco constantemente novos desafios no mundo do desenvolvimento.
-- Estudante técnico focado em análise e desenvolvimento.
-
-### Minhas Habilidades
-
-<div align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</div>
-
-### Estatísticas do GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaiosilvabrito-cyber&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Kaio Silva GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiosilvabrito-cyber&layout=compact&theme=dark" alt="Top Languages" />
-</p>
-
-### Minhas Contribuições (Snake Game)
-
-<p align="center">
-  <img src="https://github.com/kaiosilvabrito-cyber/kaiosilvabrito-cyber/blob/output/github-snake-dark.svg" alt="GitHub Snake Game" />
-</p>
-
-### Como me encontrar
-
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-
-**Email:** kaio.silva.brito@escola.pr.gov.br
-
----
-
-<p align="center">
-  <i>"O sucesso é a soma de pequenos esforços repetidos dia após dia."</i>
-</p>
+<!-- Orgulhosamente criado com GPRM ( https://gprm.itsvg.in ) -->
