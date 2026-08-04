@@ -1,18 +1,18 @@
-# Olá! Eu sou o Kaio Silva 👋
+# Olá! Eu sou o Kaio Silva
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/master/assets/developer.gif" width="400">
+  <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/master/assets/developer.gif" width="400" alt="Desenvolvedor">
 </p>
 
-### 👨‍💻 Sobre mim
+### Sobre mim
 
 Sou estudante do ensino médio técnico de **Desenvolvimento e Análise de Sistemas**. Tenho paixão por tecnologia e estou sempre buscando aprender e aprimorar minhas habilidades em programação, com foco em criar soluções modernas e eficientes.
 
-- 🔭 Atualmente estou estudando **Java** e **JavaScript**.
-- 🌱 Busco constantemente novos desafios no mundo do desenvolvimento.
-- 🎓 Estudante técnico focado em análise e desenvolvimento.
+- Atualmente estou estudando **Java** e **JavaScript**.
+- Busco constantemente novos desafios no mundo do desenvolvimento.
+- Estudante técnico focado em análise e desenvolvimento.
 
-### 🛠️ Minhas Habilidades
+### Minhas Habilidades
 
 <div align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -23,20 +23,17 @@ Sou estudante do ensino médio técnico de **Desenvolvimento e Análise de Siste
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
-### 📊 Estatísticas do GitHub
+### Estatísticas do GitHub
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaiosilvabrito-cyber&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Kaio Silva GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiosilvabrito-cyber&layout=compact&theme=radical" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://metrics.lecoq.io/kaiosilvabrito-cyber?template=classic&config.timezone=America%2FSao_Paulo" alt="Estatísticas do GitHub de Kaio Silva" width="100%">
+</p>
 
-### 📧 Como me encontrar
+### Como me encontrar
 
-<div align="left">
-  <a href="mailto:kaio.silva.brito@escola.pr.gov.br">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</div>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+
+**Email:** kaio.silva.brito@escola.pr.gov.br
 
 ---
 
